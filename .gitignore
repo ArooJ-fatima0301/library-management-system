@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.vscode/
+
+# saved library data
+library_data.json
