@@ -1,0 +1,6 @@
+{
+  "daily_fine_rate": 10,
+  "max_copies_per_book": 1000,
+  "student": {"max_books": 3, "loan_days": 14},
+  "staff": {"max_books": 5, "loan_days": 30}
+}
