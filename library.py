@@ -40,7 +40,14 @@ def add_book():
     title = input("Title: ")
     author = input("Author: ")
     category = input("Category: ")
-    copies = int(input("Number of copies: "))
+    quantity = input("Number of copies: ").strip()
+    if not quantity.isdecimal() or len(quantity) > 640:
+        print("Enter a positive whole number of up to 640 digits.")
+        return
+    copies = int(quantity)
+    if copies == 0:
+        print("Enter at least one copy.")
+        return
     books.append({
         "isbn": isbn,
         "title": title,
@@ -187,7 +194,7 @@ def search_books():
     found = 0
     for book in books:
         if (keyword in book["title"].lower() or keyword in book["author"].lower()
-                or keyword in book["category"].lower() or keyword in book["isbn"]):
+                or keyword in book["category"].lower() or keyword in book["isbn"].lower()):
             print(book["isbn"], "|", book["title"], "|", book["author"], "|",
                   book["category"], "| available:", book["available_copies"],
                   "of", book["total_copies"])
