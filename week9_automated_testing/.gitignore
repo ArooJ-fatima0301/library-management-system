@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.vscode/
+
+# saved library data (settings.json is kept)
+data/books.json
+data/members.json
+data/loans.json
+
+# Temporary verification artifacts
+*.tmp
+.pytest_cache/
